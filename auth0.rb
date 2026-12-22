@@ -5,13 +5,13 @@
 class Auth0 < Formula
   desc "Build, manage and test your Auth0 integrations from the command line"
   homepage "https://auth0.github.io/auth0-cli"
-  version "1.41.0"
+  version "1.42.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Darwin_x86_64.tar.gz"
-      sha256 "def208433796060b5a24c94a5243a2b69527c56145f6690b318da86c04436ace"
+      url "https://github.com/auth0/auth0-cli/releases/download/v1.42.0/auth0-cli_1.42.0_Darwin_x86_64.tar.gz"
+      sha256 "4c97109ae6e127646c93b70629142711e2a0738713bcce933dbdaa624701c991"
 
       def install
         bin.install "auth0"
@@ -22,8 +22,8 @@ class Auth0 < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Darwin_arm64.tar.gz"
-      sha256 "378baf6f6dbd81dc3415bac278d0e4df29a345fb5639eaf79b9e2389bed0aa8c"
+      url "https://github.com/auth0/auth0-cli/releases/download/v1.42.0/auth0-cli_1.42.0_Darwin_arm64.tar.gz"
+      sha256 "ca666cc3c905a4e9fcd2784e7636ceebb62d6fc80ed6895cc7c1e0d190193ff4"
 
       def install
         bin.install "auth0"
@@ -38,8 +38,8 @@ class Auth0 < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Linux_x86_64.tar.gz"
-        sha256 "6070a1d18081d0b2e3e3b79566fd70c265d9df8cbd1c80b1c9df226e3e923885"
+        url "https://github.com/auth0/auth0-cli/releases/download/v1.42.0/auth0-cli_1.42.0_Linux_x86_64.tar.gz"
+        sha256 "72300a86d25dff9f72985fbe366432ec71cd21ef8f6ca37ebe1fd538360b1504"
 
         def install
           bin.install "auth0"
@@ -52,8 +52,8 @@ class Auth0 < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/auth0/auth0-cli/releases/download/v1.41.0/auth0-cli_1.41.0_Linux_arm64.tar.gz"
-        sha256 "56251be95eaf56455c50c17aec097e9e59c016ef38d8fdfc74fa5a2dd4ab7281"
+        url "https://github.com/auth0/auth0-cli/releases/download/v1.42.0/auth0-cli_1.42.0_Linux_arm64.tar.gz"
+        sha256 "ac7112fbc933d55c3ce0ab1952d5ea1fd67792c37493721602745bc5da872b74"
 
         def install
           bin.install "auth0"
